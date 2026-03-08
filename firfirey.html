@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Protected Song Page</title>
+    <style>
+        body { text-align: center; font-family: Arial; margin-top: 50px; }
+        #lyrics { display: none; margin-top: 30px; white-space: pre-wrap; }
+        input { padding: 10px; font-size: 16px; }
+        button { padding: 10px 20px; font-size: 16px; margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Enter Password to Reveal the Song</h1>
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <button onclick="checkPassword()">Submit</button>
+
+    <div id="lyrics">
+        <h2>Song Lyrics:</h2>
+        <p>
+O haawaa lai sodhi hera na  
+Yo aakash lai pani  
+Thaha cha din bitigo maayaa  
+Tara raat chadai cha ni  
+Sapani maa aayi rahnu hai maya  
+Sataai rahnu malai  
+Chandrama jhai chakilo mukh ma  
+Thulo muskaan chha
+        </p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            let pass = document.getElementById("passwordInput").value;
+            if (pass === "firfirey") {
+                document.getElementById("lyrics").style.display = "block";
+            } else {
+                alert("Wrong password! Try again.");
+            }
+        }
+    </script>
+</body>
+</html>
